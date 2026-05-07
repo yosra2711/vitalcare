@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "523612773253",
+    "project_id": "vitalcare-abad7",
+    "storage_bucket": "vitalcare-abad7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:523612773253:android:9f59bab34ad168a47a42ec",
+        "android_client_info": {
+          "package_name": "com.example.vital_care"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAc9_aewa9drnAUvTa0fea0lQuy6zWIoAw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
