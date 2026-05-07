@@ -57,3 +57,6 @@ def health_check():
         "version": settings.APP_VERSION,
         "docs":    "/docs",
     }
+@app.get("/")
+def read_root():
+    return {"message": "VitalCare API running"}
